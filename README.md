@@ -1,50 +1,36 @@
-# Pandas Data Pre-processing
+# Day 2 - Exploratory Data Visualizations
 
 ## Project Description
-This project performs data pre-processing using Python and Pandas.
-It cleans the dataset, handles missing values, removes outliers,
-encodes categorical features, and splits the data into training
-and testing sets.
+This project performs Exploratory Data Analysis (EDA) using Python to understand patterns, distributions, and relationships in the dataset.
 
 ## Features
-- Load CSV dataset using Pandas.
-- Handle missing values.
-- Detect and remove outliers using the IQR method.
-- Encode categorical features using Label Encoding.
-- Split dataset into training and testing sets.
-- Input validation and error handling.
+- Load dataset using Pandas.
+- Generate feature correlation analysis.
+- Create correlation heatmaps.
+- Plot distribution curves using histograms and KDE.
+- Visualize categorical feature distributions.
+- Save generated charts as PNG images.
 
 ## Technologies Used
 - Python
 - Pandas
-- Scikit-learn
+- Matplotlib
+- Seaborn
 
 ## Project Structure
-
-Day2_Task1_Pandas_Preprocessing/
-- Data/dataset.csv
 - main.py
+- dataset.csv
 - requirements.txt
 - README.md
-
-## Installation
-
-Install the required libraries:
-
-pip install -r requirements.txt
+- charts/
 
 ## How to Run
-
-Run the Python file:
-
-python main.py
+1. Keep dataset.csv in the same folder as main.py.
+2. Run: python main.py
+3. View the generated charts in the charts folder.
 
 ## Output
-The program displays:
-- Original dataset
-- Pre-processing completion message
-- Training and testing data sizes
-- Encoded dataset
+The project generates correlation heatmaps, numerical distribution plots, and department distribution charts.
 
 ## Author
 Ananya KL
